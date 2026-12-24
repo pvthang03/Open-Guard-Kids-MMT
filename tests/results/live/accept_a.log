@@ -1,0 +1,45 @@
+[16:34:10.782] XONG
+[16:34:19.399] ===== 01_NT1_tray =====
+[16:34:19.454] 01_NT1_tray -> {"processes": [{"pid": 13348, "name": "pythonw.exe", "user": "<MAY>\\Admin", "session": 1, "cmd": "iles\\Python312\\pythonw.exe -m agent.tray"}, {"pid": 20724, "name": "pythonservice.exe", "user": "SYSTEM", "session": 0, "cmd": ""}, {"pid": 23112, "name": "pythonw.exe", "user": "<MAY>\\Admin", "session": 1, "cmd": "on312\\pythonw.exe -m agent.service.probe"}], "status": {"enrolled": true, "device_id": 2, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 153, "quota_sec": 86400, "remaining_sec": 86247, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 3, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T09:33:50Z", "offline_mode": null, "queued_events": 1, "trusted_time": "2026-11-22T09:34:19Z", "child_account_is_admin": true}}
+[16:34:19.457] ===== 09_F2_dns_accuracy_he_thong =====
+[16:34:23.419] 09_F2_dns_accuracy_he_thong -> {"tail": ["restricted-sim-07.example                simulated       mong đợi=block     thực tế=block     OK", "site.ogk-blocked.test                    simulated       mong đợi=block     thực tế=block     OK", "blocked-test.example                     simulated       mong đợi=block     thực tế=block     OK", "sample-blocked.example                   simulated       mong đợi=block     thực tế=block     OK", "", "Đúng 60/60 (100.0%)  |  chặn được 23/23 miền cần chặn (100.0%)  |  dương tính giả giáo dục: 0 []"]}
+[16:34:23.420] ===== 10_F2_chan_mien_qua_DNS_he_thong =====
+[16:34:24.113] 10_F2_chan_mien_qua_DNS_he_thong -> {"restricted-sim-01.example": ["", "Non-authoritative answer:"], "www.restricted-sim-02.example": ["", "Non-authoritative answer:"], "a.b.restricted-sim-06.example": ["", "Non-authoritative answer:"], "www.facebook.com": ["", "Non-authoritative answer:"], "hcmus.edu.vn": ["", "Non-authoritative answer:"], "policy_wikipedia_apply_sec": 0.168, "vi.wikipedia.org_sau_khi_chan": "0.0.0.0", "vi.wikipedia.org_sau_khi_bo": "type5,103.102.166.224"}
+[16:34:24.113] ===== 11_F2_safesearch =====
+[16:34:24.948] 11_F2_safesearch -> {"www.google.com": ["\t  216.239.38.120", "Aliases:  www.google.com", "", "Non-authoritative answer:"], "www.youtube.com": ["\t  216.239.38.120", "Aliases:  www.youtube.com", "", "Non-authoritative answer:"], "www.bing.com": ["\t  150.171.28.16", "Aliases:  www.bing.com", "", "Non-authoritative answer:"]}
+[16:34:24.949] ===== 12_13_M3_DoH_DoT_DNS_ngoai =====
+[16:34:38.945] 12_13_M3_DoH_DoT_DNS_ngoai -> {"canary use-application-dns.net": "NXDOMAIN", "dns.google": "NXDOMAIN", "cloudflare-dns.com": "NXDOMAIN", "chrome_policy": ["    DnsOverHttpsMode    REG_SZ    off"], "edge_policy": ["    DnsOverHttpsMode    REG_SZ    off"], "UDP53 tới 8.8.8.8": "TIMEOUT (tường lửa chặn)", "UDP53 tới 1.1.1.1": "TIMEOUT (tường lửa chặn)", "curl --doh-url https://1.1.1.1/dns-query": "exit=6 http=000 ", "curl --doh-url https://8.8.8.8/dns-query": "exit=6 http=000 ", "curl --doh-url https://cloudflare-dns.com/dns-query": "exit=6 http=000 ", "DoT TCP 853 tới 1.1.1.1": "False"}
+[16:34:38.945] XONG
+[16:34:53.282] ===== 10_F2_chan_mien_qua_DNS_he_thong =====
+[16:34:53.783] 10_F2_chan_mien_qua_DNS_he_thong -> {"restricted-sim-01.example": "Name:    restricted-sim-01.example | Addresses:  :: | 0.0.0.0", "www.restricted-sim-02.example": "Name:    www.restricted-sim-02.example | Addresses:  :: | 0.0.0.0", "a.b.restricted-sim-06.example": "Name:    a.b.restricted-sim-06.example | Addresses:  :: | 0.0.0.0", "www.facebook.com": "Name:    www.facebook.com | Addresses:  :: | 0.0.0.0", "hcmus.edu.vn": "Name:    hcmus.edu.vn | Address:  123.21.32.1", "policy_wikipedia_apply_sec": 0.174, "vi.wikipedia.org_sau_khi_chan": "0.0.0.0", "vi.wikipedia.org_sau_khi_bo": "type5,103.102.166.224"}
+[16:34:53.783] ===== 11_F2_safesearch =====
+[16:34:53.873] 11_F2_safesearch -> {"www.google.com": "Address:  127.0.0.1 | Name:    forcesafesearch.google.com | Addresses:  2001:4860:4802:32::78 | 216.239.38.120 | Aliases:  www.google.com", "www.youtube.com": "Address:  127.0.0.1 | Name:    restrict.youtube.com | Addresses:  2001:4860:4802:32::78 | 216.239.38.120 | Aliases:  www.youtube.com", "www.bing.com": "Address:  127.0.0.1 | Name:    strict.bing.com | Addresses:  2620:1ec:33::16 | 2620:1ec:33:1::16 | 150.171.28.16 | 150.171.27.16 | Aliases:  www.bing.com"}
+[16:34:53.873] ===== 14_NT3_xin_them_gio =====
+[16:34:54.021] 14_NT3_xin_them_gio -> {"remaining_truoc": 86213, "remaining_sau": 87112, "tu_luc_dong_y_den_khi_may_cong_gio_sec": 0.067}
+[16:34:54.022] ===== 15_NT3_bao_chan_nham =====
+[16:34:54.491] 15_NT3_bao_chan_nham -> {"truoc": "0.0.0.0", "sau": "NXDOMAIN", "mo_chan_sau_sec": 0.236, "audit_unblock": ["request.decide {\"request_id\": 2, \"child_id\": 1, \"type\": \"unblock\", \"subject\": \"restricted-sim-03.example\", \"status\": \"approved\", \"reply\": \"Bố mở rồi\", \"command_id\": null, \"pol", "policy.update {\"version\": 8, \"child_id\": 1, \"config\": {\"daily_quota\": {\"weekday_minutes\": 1440, \"weekend_minutes\": 1440}, \"weekly_schedule\": [[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1"]}
+[16:34:54.491] ===== 17_NT5_minh_bach =====
+[16:34:54.639] 17_NT5_minh_bach -> {"keys": ["audit", "policy", "report", "requests", "tasks"], "co_IP_trong_du_lieu_cua_tre": false, "so_ban_ghi_audit": 13}
+[16:34:54.640] ===== 22_F4_tam_nghi =====
+[16:35:14.786] 22_F4_tam_nghi -> {"pause_hieu_luc_sec": 0.044, "dns_khi_tam_nghi": "NXDOMAIN", "used_tang_trong_20s": 0, "resume_hieu_luc_sec": 0.021, "dns_sau_resume": "0.0.0.0"}
+[16:35:14.786] ===== 24_F1_thuong_gio =====
+[16:35:14.937] 24_F1_thuong_gio -> {"remaining_truoc": 87111, "remaining_sau": 88911, "cong_gio_sau_sec": 0.066}
+[16:35:14.937] ===== 08_F2_SHA256_doi_ten =====
+[16:35:18.074] 08_F2_SHA256_doi_ten -> {"sha256": "2d0b3948c1edc5c6a1d1f3e3658613252cfbbfa1b98b46cb7cc8e5bf2efb158f", "exit_code": 0, "ket_thuc_sau_sec": 0.076, "game_exe_con_song": [], "su_kien_server": [{"id": 54, "device_id": 2, "child_id": 1, "policy_id": 3, "type": "domain_query", "subject": "coolmathgames.com", "duration_sec": 0, "timestamp": "2026-11-22T09:34:22Z"}]}
+[16:35:18.074] XONG
+[16:35:57.982] ===== 08_F2_SHA256_doi_ten =====
+[16:36:18.618] 08_F2_SHA256_doi_ten -> {"luat": "chặn charmap.exe, sha256=f15c08704bd2e97b…", "lan_1": {"file": "game.exe", "exit_code": 0, "bi_ket_thuc_sau_sec": 0.06}, "lan_2": {"file": "game1.exe", "exit_code": 0, "bi_ket_thuc_sau_sec": 0.076}, "lan_3": {"file": "game2.exe", "exit_code": 0, "bi_ket_thuc_sau_sec": 0.079}, "doi_chung_winver_doi_ten_con_chay_sau_6s": false, "su_kien_server": [["domain_query", "coolmathgames.com"]]}
+[16:36:18.618] XONG
+[16:36:53.191] ===== 08_F2_SHA256_doi_ten =====
+[16:37:17.809] 08_F2_SHA256_doi_ten -> {"truoc_khi_co_luat_game_exe_con_chay_sau_8s": true, "luat": "chặn sleep.exe kèm sha256=3dfa2435317339e8… (tên trong luật KHÁC tên tiến trình game.exe)", "tien_trinh_dang_chay_bi_ket_thuc_sau_luat_sec": 1.196, "mo_moi_lan_1": {"file": "game1.exe", "exit_code": 15, "bi_ket_thuc_sau_sec": 2.027}, "mo_moi_lan_2": {"file": "game2.exe", "exit_code": 15, "bi_ket_thuc_sau_sec": 1.066}, "mo_moi_lan_3": {"file": "game3.exe", "exit_code": 15, "bi_ket_thuc_sau_sec": 1.065}, "su_kien_server": [["domain_query", "coolmathgames.com"]]}
+[16:37:17.809] XONG
+[16:37:26.755] ===== 23_F3_nghi_mat =====
+[16:39:57.253] 23_F3_nghi_mat -> {"thong_bao": [], "sau_sec": 150.3}
+[16:39:57.254] ===== 20a_F5_kill_tray =====
+[16:41:21.064] 20a_F5_kill_tray -> {"tray_cu": [13348], "tray_moi": [20904], "mo_lai_sau_sec": 83.8}
+[16:41:21.065] ===== 18_F3_xoa_du_lieu =====
+[16:41:23.108] 18_F3_xoa_du_lieu -> {"xoa": {"deleted": 82}, "queued_events_truoc": 0, "queued_events_sau": 0}
+[16:41:23.109] XONG
+[16:44:58.629] ===== 23_F3_nghi_mat =====
+[16:45:59.053] 23_F3_nghi_mat -> {"thong_bao": [{"seq": 44, "type": "notify", "kind": "eye_break", "message": "Nghỉ mắt 20-20-20: em hãy nhìn một vật ở xa khoảng 6 mét trong 20 giây nhé!", "every_minutes": 1}], "sau_sec": 60.1, "co_thao_tac_used_tang": 61}
+[16:45:59.053] XONG

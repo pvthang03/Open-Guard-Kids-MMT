@@ -1,0 +1,129 @@
+{
+  "_about": "Bảng phân loại tên miền/ứng dụng của OGK-Agent (F2). Mỗi mục là tên miền gốc; mọi tên miền con được tính theo mục cụ thể nhất (vd education.minecraft.net thắng minecraft.net). Nhóm age_inappropriate CHỈ chứa tên miền MÔ PHỎNG (.example/.test) theo quy định dữ liệu kiểm thử của đề bài; khi triển khai thật, phụ huynh bổ sung qua blacklist hoặc dùng DNS upstream lọc gia đình.",
+  "version": 1,
+  "categories": {
+    "education": [
+      "tongdai111.vn", "moet.gov.vn", "hcm.edu.vn", "vnedu.vn", "edu.vn",
+      "hcmus.edu.vn", "vnu.edu.vn", "hust.edu.vn", "hanoi.edu.vn", "danang.edu.vn",
+      "olm.vn", "hocmai.vn", "vietjack.com", "loigiaihay.com", "hoc247.net",
+      "vndoc.com", "violet.vn", "vioedu.vn", "k12online.vn", "azota.vn",
+      "nxbgd.vn", "sachmem.vn", "igiaoduc.vn", "monkey.edu.vn", "nxbkimdong.com.vn",
+      "thieunien.vn", "laban.vn", "rung.vn", "vdict.com", "tratu.soha.vn",
+      "khanacademy.org", "wikipedia.org", "wikimedia.org", "wiktionary.org", "wikibooks.org",
+      "britannica.com", "duolingo.com", "scratch.mit.edu", "mit.edu", "code.org",
+      "coursera.org", "edx.org", "ted.com", "natgeokids.com", "pbslearningmedia.org",
+      "nasa.gov", "ck12.org", "desmos.com", "geogebra.org", "wolframalpha.com",
+      "mathsisfun.com", "ixl.com", "prodigygame.com", "typingclub.com", "typing.com",
+      "brainpop.com", "starfall.com", "abcya.com", "storylineonline.net", "gutenberg.org",
+      "archive.org", "openlibrary.org", "oxfordlearnersdictionaries.com", "cambridge.org", "merriam-webster.com",
+      "dictionary.com", "thesaurus.com", "quizlet.com", "kahoot.com", "kahoot.it",
+      "quizizz.com", "padlet.com", "canva.com", "w3schools.com", "codecombat.com",
+      "tynker.com", "blockly.games", "classroom.google.com", "docs.google.com", "drive.google.com",
+      "meet.google.com", "teams.microsoft.com", "office.com", "onenote.com", "zoom.us",
+      "education.minecraft.net", "google.com", "google.com.vn", "bing.com", "duckduckgo.com"
+    ],
+    "entertainment": [
+      "youtube.com", "youtu.be", "youtubekids.com", "youtube-nocookie.com", "netflix.com",
+      "spotify.com", "zingmp3.vn", "nhaccuatui.com", "fptplay.vn", "vieon.vn",
+      "tv360.vn", "galaxyplay.vn", "disneyplus.com", "disney.com", "pbskids.org",
+      "cartoonnetwork.com", "nickjr.com", "nick.com", "sesamestreet.org", "vtv.vn",
+      "vtvgo.vn", "vnexpress.net", "tuoitre.vn", "thanhnien.vn", "dantri.com.vn",
+      "znews.vn", "vietnamnet.vn", "nld.com.vn", "kenh14.vn", "24h.com.vn",
+      "webtoons.com", "lego.com", "pokemon.com", "marvel.com", "crunchyroll.com",
+      "twitch.tv", "soundcloud.com", "imdb.com", "vimeo.com", "dailymotion.com",
+      "bilibili.tv", "iq.com", "wetv.vip"
+    ],
+    "social_network": [
+      "facebook.com", "fb.com", "fbcdn.net", "messenger.com", "instagram.com",
+      "cdninstagram.com", "threads.net", "tiktok.com", "tiktokcdn.com", "tiktokv.com",
+      "twitter.com", "x.com", "twimg.com", "snapchat.com", "reddit.com",
+      "redd.it", "discord.com", "discord.gg", "discordapp.com", "pinterest.com",
+      "tumblr.com", "linkedin.com", "telegram.org", "t.me", "whatsapp.com",
+      "whatsapp.net", "zalo.me", "zaloapp.com", "lemon8-app.com", "quora.com",
+      "weibo.com", "vk.com", "line.me", "bereal.com", "bsky.app",
+      "mastodon.social"
+    ],
+    "games": [
+      "roblox.com", "rbxcdn.com", "minecraft.net", "mojang.com", "steampowered.com",
+      "steamcommunity.com", "epicgames.com", "fortnite.com", "ea.com", "ubisoft.com",
+      "blizzard.com", "battle.net", "riotgames.com", "leagueoflegends.com", "playvalorant.com",
+      "garena.vn", "garena.com", "vnggames.com", "poki.com", "crazygames.com",
+      "friv.com", "y8.com", "miniclip.com", "kizi.com", "coolmathgames.com",
+      "armorgames.com", "kongregate.com", "itch.io", "chess.com", "lichess.org",
+      "nintendo.com", "playstation.com", "xbox.com", "supercell.com", "hoyoverse.com",
+      "pubg.com", "krunker.io", "slither.io", "agar.io", "innersloth.com",
+      "gamejolt.com"
+    ],
+    "age_inappropriate": [
+      "ogk-blocked.test", "blocked-test.example", "sample-blocked.example",
+      "restricted-sim-01.example", "restricted-sim-02.example", "restricted-sim-03.example",
+      "restricted-sim-04.example", "restricted-sim-05.example", "restricted-sim-06.example",
+      "restricted-sim-07.example", "restricted-sim-08.example", "restricted-sim-09.example",
+      "restricted-sim-10.example"
+    ],
+    "uncategorized": [
+      "example.com", "example.org", "example.net", "iana.org", "microsoft.com",
+      "windowsupdate.com", "msftconnecttest.com", "msftncsi.com", "live.com", "outlook.com",
+      "apple.com", "mozilla.org", "mozilla.net", "firefox.com", "gstatic.com",
+      "googleapis.com", "googleusercontent.com", "googlevideo.com", "ytimg.com", "akamaihd.net",
+      "akamaized.net", "cloudfront.net", "cloudflare.com", "digicert.com", "letsencrypt.org",
+      "github.com", "githubusercontent.com", "shopee.vn", "lazada.vn", "tiki.vn"
+    ]
+  },
+  "apps": {
+    "_about": "Nhóm của ỨNG DỤNG (tên tệp thực thi, chữ thường) cho ngân sách theo nhóm (F1 NÊN CÓ).",
+    "winword.exe": "education", "excel.exe": "education", "powerpnt.exe": "education",
+    "onenote.exe": "education", "scratch.exe": "education", "scratch 3.exe": "education",
+    "geogebra.exe": "education", "calc.exe": "education", "calculatorapp.exe": "education",
+    "mspaint.exe": "education", "notepad.exe": "education", "zoom.exe": "education", "ms-teams.exe": "education",
+    "minecraft.exe": "games", "minecraftlauncher.exe": "games", "javaw.exe": "games",
+    "robloxplayerbeta.exe": "games", "robloxplayerlauncher.exe": "games", "steam.exe": "games",
+    "epicgameslauncher.exe": "games", "leagueclient.exe": "games", "riotclientservices.exe": "games",
+    "valorant.exe": "games", "fortniteclient-win64-shipping.exe": "games", "game-demo.exe": "games",
+    "spotify.exe": "entertainment", "vlc.exe": "entertainment", "netflix.exe": "entertainment",
+    "discord.exe": "social_network", "telegram.exe": "social_network", "zalo.exe": "social_network",
+    "whatsapp.exe": "social_network", "messenger.exe": "social_network"
+  },
+  "doh_endpoints": [
+    "dns.google", "dns.google.com", "8888.google", "cloudflare-dns.com", "mozilla.cloudflare-dns.com",
+    "chrome.cloudflare-dns.com", "one.one.one.one", "1dot1dot1dot1.cloudflare-dns.com",
+    "security.cloudflare-dns.com", "family.cloudflare-dns.com", "dns.quad9.net", "dns9.quad9.net",
+    "dns10.quad9.net", "dns11.quad9.net", "doh.opendns.com", "doh.familyshield.opendns.com",
+    "dns.nextdns.io", "doh.cleanbrowsing.org", "dns.adguard.com", "dns.adguard-dns.com",
+    "doh.mullvad.net", "dns.alidns.com", "doh.pub", "doh.dns.sb", "ordns.he.net",
+    "dns.controld.com", "freedns.controld.com"
+  ],
+  "doh_canary": ["use-application-dns.net"],
+  "doh_ips": [
+    "8.8.8.8", "8.8.4.4", "1.1.1.1", "1.0.0.1", "1.1.1.2", "1.0.0.2", "1.1.1.3", "1.0.0.3",
+    "9.9.9.9", "149.112.112.112", "208.67.222.222", "208.67.220.220", "94.140.14.14", "94.140.15.15",
+    "45.90.28.0", "45.90.30.0", "185.228.168.168", "185.228.169.168"
+  ],
+  "safesearch": {
+    "_about": "Ánh xạ CNAME do chính các nhà cung cấp công bố để ép SafeSearch ở tầng DNS.",
+    "google": "forcesafesearch.google.com",
+    "youtube": "restrict.youtube.com",
+    "bing": "strict.bing.com",
+    "duckduckgo": "safe.duckduckgo.com"
+  },
+  "ignore_for_reports": [
+    "gstatic.com", "googleapis.com", "googleusercontent.com", "googlevideo.com", "ggpht.com",
+    "ytimg.com", "gvt1.com", "gvt2.com", "1e100.net", "doubleclick.net",
+    "google-analytics.com", "googletagmanager.com", "googlesyndication.com", "akamaihd.net", "akamaized.net",
+    "akamaiedge.net", "edgekey.net", "edgesuite.net", "cloudfront.net", "azureedge.net",
+    "msftconnecttest.com", "msftncsi.com", "windowsupdate.com", "windows.net", "windows.com",
+    "live.net", "office.net", "bing.net", "trafficmanager.net", "digicert.com",
+    "letsencrypt.org", "fbcdn.net", "cdninstagram.com", "tiktokcdn.com", "twimg.com",
+    "rbxcdn.com", "mozilla.net", "local", "localhost", "arpa"
+  ],
+  "default_policy_6_11": {
+    "_about": "Chính sách mặc định đề xuất cho trẻ 6–11 tuổi (dashboard dùng làm mẫu khi tạo luật).",
+    "daily_quota": {"weekday_minutes": 90, "weekend_minutes": 120},
+    "domains": {"blocked_categories": ["age_inappropriate", "social_network"], "enforce_safesearch": true},
+    "category_budgets_minutes": {"games": 45},
+    "warn_before_minutes": [10, 5, 1],
+    "grace_seconds": 60,
+    "idle_timeout_minutes": 5,
+    "offline": {"max_days": 7, "on_expire": "fail_closed"}
+  }
+}

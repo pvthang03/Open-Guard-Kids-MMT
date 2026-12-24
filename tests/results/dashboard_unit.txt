@@ -1,0 +1,17 @@
+✔ server-provided names cannot inject markup (1.0278ms)
+✔ duration handles unlimited, exhausted and rounding at warning boundaries (0.1354ms)
+✔ device goes offline when heartbeat is stale even if websocket says online (0.1244ms)
+✔ pairing countdown expires rather than wrapping negative (0.0833ms)
+✔ application rules preserve hashes and reject malformed input (0.8306ms)
+✔ policy roundtrip preserves unedited settings and copies schedule (14.9137ms)
+✔ policy rejects wrong schedule and quota outside server limits (0.2227ms)
+✔ server validation and lockout responses are readable (0.1633ms)
+✔ eye break 20-20-20 setting is read from form and kept when field absent (0.448ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73.5042

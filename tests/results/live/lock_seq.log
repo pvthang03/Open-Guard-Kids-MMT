@@ -1,0 +1,24 @@
+[16:49:40.287] ===== quota =====
+[16:49:40.419] quota 16 phút, còn 88804 s
+[16:52:18.808] ===== quota =====
+[16:52:25.209] extra hôm nay 2700 s
+[16:52:25.209] quota 0 phút, còn 2239 s
+[17:30:44.724] {"quota_phut": 0, "extra_hom_nay_sec": 2700, "remaining_luc_dau_sec": 2239, "thong_bao": [{"kind": "warning", "t_sec": 1639.5, "msg": "Còn 10 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "warning", "t_sec": 1938.7, "msg": "Còn 5 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "warning", "t_sec": 2179.6, "msg": "Còn 1 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "grace", "t_sec": 2238.8, "msg": "Hết giờ rồi! Em có 60 giây để lưu bài trước khi máy khóa."}, {"kind": "locked", "t_sec": 2299.0, "msg": "Hôm nay em đã dùng hết thời gian dùng máy. Hẹn em ngày mai nhé!"}], "khoa_luc_sec": 2299.4, "an_han_thuc_te_sec": 60.6, "used_tang": 2299, "wall_den_luc_khoa_sec": 2299.4, "state_luc_khoa": "locked", "khoi_phuc_quota_sau_sec": 0.10186270000122022}
+[17:30:44.725] … chờ người dùng mở khóa máy
+[17:30:45.726] đã mở khóa
+[17:30:50.726] ===== lock =====
+[17:30:52.634] {"khoa_sau_sec": 1.908}
+[17:30:54.643] … chờ người dùng mở khóa máy
+[17:30:56.644] đã mở khóa
+[17:31:01.645] ===== lich =====
+[17:32:02.048] {"tat_khung": "thu 8 khung 17:30", "agent_nhan_luat_sau_sec": 0.18027320000146574, "khoa_sau_khi_luu_sec": null, "khoa_sau_khi_agent_nhan_luat_sec": null}
+[17:32:02.049] ===== winl =====
+[17:33:05.091] {"used_tang_trong_60s_khoa": 0, "state": "ok"}
+[17:33:05.092] … chờ người dùng mở khóa máy
+[17:33:05.092] đã mở khóa
+[17:33:10.093] XONG {"03_02_quota": {"quota_phut": 0, "extra_hom_nay_sec": 2700, "remaining_luc_dau_sec": 2239, "thong_bao": [{"kind": "warning", "t_sec": 1639.5, "msg": "Còn 10 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "warning", "t_sec": 1938.7, "msg": "Còn 5 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "warning", "t_sec": 2179.6, "msg": "Còn 1 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"}, {"kind": "grace", "t_sec": 2238.8, "msg": "Hết giờ rồi! Em có 60 giây để lưu bài trước khi máy khóa."}, {"kind": "locked", "t_sec": 2299.0, "msg": "Hôm nay em đã dùng hết thời gian dùng máy. Hẹn em ngày mai nhé!"}], "khoa_luc_sec": 2299.4, "an_han_thuc_te_sec": 60.6, "used_tang": 2299, "wall_den_luc_khoa_sec": 2299.4, "state_luc_khoa": "locked", "khoi_phuc_quota_sau_sec": 0.10186270000122022}, "16_lock_now": {"khoa_sau_sec": 1.908}, "04_lich": {"tat_khung": "thu 8 khung 17:30", "agent_nhan_luat_sau_sec": 0.18027320000146574, "khoa_sau_khi_luu_sec": null, "khoa_sau_khi_agent_nhan_luat_sec": null}, "05b_win_L": {"used_tang_trong_60s_khoa": 0, "state": "ok"}}
+[17:33:45.273] ===== lich =====
+[17:33:45.613] {"tat_khung": "thu 8 khung 17:30", "agent_nhan_luat_sau_sec": 0.13212940000084927, "khoa_sau_khi_luu_sec": 0.161, "khoa_sau_khi_agent_nhan_luat_sec": 0.029, "thong_bao": []}
+[17:33:45.614] … chờ người dùng mở khóa máy
+[17:33:46.615] đã mở khóa
+[17:33:51.616] XONG {"04_lich": {"tat_khung": "thu 8 khung 17:30", "agent_nhan_luat_sau_sec": 0.13212940000084927, "khoa_sau_khi_luu_sec": 0.161, "khoa_sau_khi_agent_nhan_luat_sec": 0.029, "thong_bao": []}}

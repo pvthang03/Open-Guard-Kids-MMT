@@ -1,0 +1,32 @@
+kich_ban,giay_tu_luc_bat_dau,gio,su_kien,chi_tiet
+chuẩn bị,6.484,18:48:42.748,"Agent đã ghép đôi, WS nối",device=1
+K1,11.505,18:48:47.769,CẮT MẠNG (lỗ đen) trong 180 s,
+K1,99.471,18:50:15.735,Agent phát hiện mất kết nối (ws_connected=false),
+K1,99.477,18:50:15.741,Phụ huynh gửi lệnh ADD_TIME_15M khi máy trẻ mất mạng,id=1
+K1,101.49,18:50:17.754,Hỏi 10 miền bị chặn qua DNS proxy khi mất mạng,vẫn chặn 10/10
+K1,101.52,18:50:17.784,Sự kiện đang đệm trên Agent,10
+K1,191.531,18:51:47.795,NỐI MẠNG LẠI,Agent đếm thêm 180 s trong lúc mất mạng; server_online=False
+K1,211.636,18:52:07.900,Heartbeat đầu tiên tới server (last_seen_at mới),
+K1,211.657,18:52:07.921,Đồng bộ hết sự kiện đệm (queued_events=0),
+K1,211.724,18:52:07.988,Lệnh tạo lúc mất mạng được ACK,
+K1,212.662,18:52:08.926,WS nối lại,
+K1,212.729,18:52:08.993,Sự kiện blocked_domain mới trên server,10 (kỳ vọng 10)
+K2,277.741,18:53:14.005,KILL server (TerminateProcess) trong 120 s,11 sự kiện đã commit
+K2,277.805,18:53:14.069,Agent phát hiện mất kết nối,
+K2,279.824,18:53:16.087,Hỏi 10 miền bị chặn khi server chết,vẫn chặn 10/10
+K2,397.741,18:55:14.005,KHỞI ĐỘNG LẠI server (cùng DB + khóa),
+K2,399.915,18:55:16.179,Server /health OK,khởi động 2.17 s
+K2,399.92,18:55:16.184,Dữ liệu đã commit sau khi sập,11 / 11 sự kiện
+K2,399.946,18:55:16.209,"WS nối lại (token cũ, không ghép đôi lại)",
+K2,400.024,18:55:16.287,Đồng bộ hết sự kiện đệm,
+K2,400.102,18:55:16.366,Sự kiện blocked_domain mới trên server,10 (kỳ vọng 10); enrolled=True
+K3,420.108,18:55:36.371,"KILL Agent (TerminateProcess, như taskkill /f)",used_sec=418
+K3,420.177,18:55:36.441,Khi Agent chết: phụ huynh gửi lệnh + đổi luật,"lệnh 2, luật v3"
+K3,425.108,18:55:41.372,KHỞI ĐỘNG LẠI Agent sau 5 s (độ trễ Recovery Options lần 1),
+K3,425.682,18:55:41.945,DNS proxy sẵn sàng,0.57 s sau khi chạy lại
+K3,425.701,18:55:41.964,WS nối lại,
+K3,425.706,18:55:41.969,Lệnh tồn đọng được ACK,
+K3,425.73,18:55:41.994,Luật mới v3 được áp,
+K3,425.781,18:55:42.045,Thời gian dùng máy sau khi chạy lại,"used_sec trước kill 418, sau chạy lại 410"
+K3b,425.781,18:55:42.045,KILL Agent và KHÔNG chạy lại — đo tới khi dashboard báo ngoại tuyến,
+K3b,425.794,18:55:42.057,GET /devices: online=false,

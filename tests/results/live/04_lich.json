@@ -1,0 +1,10 @@
+{
+  "tat_khung": "CN 17:30",
+  "agent_nhan_luat_sau_sec": 0.166,
+  "thong_bao_sec": {
+    "policy_updated": 0.14,
+    "grace": 1.14,
+    "locked": 62.13
+  },
+  "man_hinh_khoa_sau_sec": 62.88
+}

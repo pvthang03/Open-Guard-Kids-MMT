@@ -1,0 +1,220 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261122175008
+Username: <an>
+RunAs User: <an>
+Configuration Name: 
+Machine: <an>
+Host Application: <an>
+Process ID: <an>
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is <thu-muc-tam>\live\admin2.log
+
+==================== 0. luat OGK-Block-DNS-Out-v6 truoc ban sua  [17:50:09.011] ====================
+UDP53 IPv6 2001:4860:4860::8888: OSError [WinError 10051] A socket operation was attempted to an unreachable network
+UDP53 IPv6 2606:4700:4700::1111: OSError [WinError 10051] A socket operation was attempted to an unreachable network
+OGK-Block-DNS-Out, OGK-Block-DoH-IP, OGK-Block-DNS-Out, OGK-Block-DoH-IP, OGK-Block-DoT
+netsh voi ::/0 ->  One or more of the address prefixes is invalid.  Usage: add rule name=<string>       dir=in|out       action=allow|block|bypass       [program=<program path>]       [service=<service short name>|any]       [description=<string>]       [enable=yes|no (default=yes)]       [profile=public|private|domain|any[,...]]       [localip=any|<IPv4 address>|<IPv6 address>|<subnet>|<range>|<list>]       [remoteip=any|localsubnet|dns|dhcp|wins|defaultgateway|          <IPv4 address>|<IPv6 address>|<subnet>|<range>|<list>]       [localport=0-65535|<port range>[,...]|RPC|RPC-EPMap|IPHTTPS|any (default=any)]       [remoteport=0-65535|<port range>[,...]|any (default=any)]       [protocol=0-255|icmpv4|icmpv6|icmpv4:type,code|icmpv6:type,code|          tcp|udp|any (default=any)]       [interfacetype=wireless|lan|ras|any]       [rmtcomputergrp=<SDDL string>]       [rmtusrgrp=<SDDL string>]       [edge=yes|deferapp|deferuser|no (default=no)]       [security=authenticate|authenc|authdynenc|authnoencap|notrequired           (default=notrequired)]  Remarks:        - Add a new inbound or outbound rule to the firewall policy.       - Rule name should be unique and cannot be "all".       - If a remote computer or user group is specified, security must be         authenticate, authenc, authdynenc, or authnoencap.       - Setting security to authdynenc allows systems to dynamically         negotiate the use of encryption for traffic that matches         a given Windows Defender Firewall rule. Encryption is negotiated based on         existing connection security rule properties. This option         enables the ability of a machine to accept the first TCP         or UDP packet of an inbound IPsec connection as long as         it is secured, but not encrypted, using IPsec.         Once the first packet is processed, the server will         re-negotiate the connection and upgrade it so that         all subsequent communications are fully encrypted.       - If action=bypass, the remote computer group must be specified when dir=in.       - If service=any, the rule applies only to services.       - ICMP type or code can be "any".       - Edge can only be specified for inbound rules.       - AuthEnc and authnoencap cannot be used together.       - Authdynenc is valid only when dir=in.       - When authnoencap is set, the security=authenticate option becomes an         optional parameter.  Examples:        Add an inbound rule with no encapsulation security for browser.exe:       netsh advfirewall firewall add rule name="allow browser"       dir=in program="c:\programfiles\browser\browser.exe"       security=authnoencap action=allow        Add an outbound rule for port 80:       netsh advfirewall firewall add rule name="allow80"       protocol=TCP dir=out localport=80 action=block        Add an inbound rule requiring security and encryption       for TCP port 80 traffic:       netsh advfirewall firewall add rule       name="Require Encryption for Inbound TCP/80"       protocol=TCP dir=in localport=80 security=authdynenc       action=allow        Add an inbound rule for browser.exe and require security       netsh advfirewall firewall add rule name="allow browser"       dir=in program="c:\program files\browser\browser.exe"       security=authenticate action=allow        Add an authenticated firewall bypass rule for group       acmedomain\scanners identified by a SDDL string:       netsh advfirewall firewall add rule name="allow scanners"       dir=in rmtcomputergrp=<SDDL string> action=bypass       security=authenticate        Add an outbound allow rule for local ports 5000-5010 for udp-       Add rule name="Allow port range" dir=out protocol=udp localport=5000-5010 action=allow
+
+==================== 0b. cap nhat ban sua (netguard IPv6, on_connected) vao Program Files  [17:50:11.339] ====================
+WARNING: Waiting for service 'OpenGuard Kids Agent (OGKAgent)' to stop...
+OGK-Block-DNS-Out, OGK-Block-DNS-Out-v6, OGK-Block-DoH-IP, OGK-Block-DNS-Out, OGK-Block-DNS-Out-v6, OGK-Block-DoH-IP, OGK-Block-DoT
+
+
+RemoteAddress : ::-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+
+RemoteAddress : ::-ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff
+UDP53 IPv6 2001:4860:4860::8888: OSError [WinError 10051] A socket operation was attempted to an unreachable network
+UDP53 IPv6 2606:4700:4700::1111: OSError [WinError 10051] A socket operation was attempted to an unreachable network
+
+==================== 1. M1 pktmon  [17:50:24.994] ====================
+pktmon : Packet Monitor is not running.
+At <thu-muc-tam>\live\admin2
+_tests.ps1:32 char:5
++     pktmon stop 2>$null | Out-Null
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Packet Monitor is not running.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Filter added.
+
+Logger Parameters:
+    Logger name:        PktMon
+    Logging mode:       Circular
+    Log file:           C:\Users\Admin\AppData\Local\Temp\claude\9e9a0674e230f05f\d082482a-e62e-4b1a-b687-2c01f64d5d00\s
+cratchpad\live\m1.etl
+    Max file size:      512 MB
+    Memory used:        512 MB
+
+Collected Data:
+    Packet counters, packet capture
+
+Capture Type:
+    All packets
+
+Monitored Components:
+    All
+
+Packet Filters:
+     # Name  Port
+     - ----  ----
+     1 DNS53   53
+restricted-sim-01.example False
+Flushing logs...
+Merging metadata...
+Log file: <thu-muc-tam>\live
+\m1.etl (No events lost)
+Processing...
+
+Packets total:       432
+Packet drop count:   1
+Packets formatted:   432
+Formatted file:      C:\Users\Admin\AppData\Local\Temp\claude\9e9a0674e230f05f\d082482a-e62e-4b1a-b687-2c01f64d5d00\scra
+tchpad\live\m1.pcapng
+
+==================== 2. M6 lui dong ho 3 gio  [17:50:35.351] ====================
+status truoc: {"enrolled": true, "device_id": 2, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 3001, "quota_sec": 86400, "remaining_sec": 86099, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 27, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 11, "trusted_time": "2026-11-22T10:50:35Z", "child_account_is_admin": true}
+da lui gio: 11/22/2026 14:50:35
+t+10s {"enrolled": true, "device_id": 2, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 3011, "quota_sec": 86400, "remaining_sec": 86089, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 27, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 12, "trusted_time": "2026-11-22T10:50:45Z", "child_account_is_admin": true}
+t+20s {"enrolled": true, "device_id": 2, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 3021, "quota_sec": 86400, "remaining_sec": 86079, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 27, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 12, "trusted_time": "2026-11-22T10:50:55Z", "child_account_is_admin": true}
+t+30s {"enrolled": true, "device_id": 2, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 3031, "quota_sec": 86400, "remaining_sec": 86069, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 27, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 12, "trusted_time": "2026-11-22T10:51:06Z", "child_account_is_admin": true}
+t+40s {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:51:16Z", "child_account_is_admin": true}
+t+51s {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:51:26Z", "child_account_is_admin": true}
+t+61s {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:51:36Z", "child_account_is_admin": true}
+t+71s {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:51:46Z", "child_account_is_admin": true}
+t+81s {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:51:56Z", "child_account_is_admin": true}
+da tra gio: 11/22/2026 17:51:56
+Sending resync command to local computer
+The computer did not resync because the time service was shutting down.
+sau resync: 11/22/2026 17:52:01
+status sau: {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": 86061, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": true, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:52:12Z", "child_account_is_admin": true}
+
+==================== 3. M3 #1 doi DNS Wi-Fi sang 8.8.8.8  [17:52:17.070] ====================
+ngay sau khi doi: 8.8.8.8
+nslookup trong luc DNS=8.8.8.8: nslookup : *** dns.google can't find restricted-sim-01.example: Non-existent domain At <thu-muc-tam>\live\admin 2_tests.ps1:72 char:44 + ... .8.8: " + ((nslookup -timeout=2 -retry=1 restricted-sim-01.example 2> ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (*** dns.google ...existent domain:String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: dns.google Address: 8.8.8.8
+Agent dat lai DNS=127.0.0.1 sau 150.3 s (hien tai: 8.8.8.8)
+
+==================== 4. M3 #9 kill pythonservice (admin)  [17:54:47.503] ====================
+pid cu 24600 -> moi 3528, SCM chay lai sau 6.8 s
+IPC tra loi lai sau 6.95 s: {"enrolled": false, "device_id": null, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 0, "quota_sec": 7200, "remaining_sec": null, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 0, "server_online": false, "ws_connected": false, "last_sync": "2026-11-22T10:50:14Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T10:54:58Z", "child_account_is_admin": true}
+Get-Content : Cannot find path 'D:\HCMUS\Coding\Computer 
+Network\Projects\OpenGuard_Kids_Project\tests\results\live\M3_9_dns_khi_kill_service.json' because it does not exist.
+At <thu-muc-tam>\live\admin2
+_tests.ps1:97 char:5
++     Get-Content "$O\M3_9_dns_khi_kill_service.json"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (D:\HCMUS\Coding...ll_service.json:String) [Get-Content], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+Get-Content : Cannot find path 'D:\HCMUS\Coding\Computer
+Network\Projects\OpenGuard_Kids_Project\tests\results\live\M3_9_dns_khi_kill_service.json' because it does not exist.
+At <thu-muc-tam>\live\admin
+2_tests.ps1:97 char:5
++     Get-Content "$O\M3_9_dns_khi_kill_service.json"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (D:\HCMUS\Coding...ll_service.json:String) [Get-Content], ItemNotFoundEx
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+
+
+==================== 5. M3 #8 tai khoan thuong ogk-be-na  [17:54:59.063] ====================
+nhom Administrators: <MAY>\Admin, <MAY>\Administrator
+
+### whoami /groups (co Administrators?)
+<MAY>\ogk-be-na
+
+isAdmin=False
+
+### DNS he thong voi mien bi chan (Agent loc ca tai khoan khac)
+nslookup : *** dns.google can't find restricted-sim-01.example: Non-existent domain
+At C:\Users\Public\ogk_test\be_na.ps1:10 char:67
++ ... (Agent loc ca tai khoan khac)" { nslookup restricted-sim-01.example }
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + Categor
+
+### sc.exe stop OGKAgent
+[SC] OpenService FAILED 5:
+
+Access is denied.
+
+### sc.exe config OGKAgent start= disabled
+[SC] OpenService FAILED 5:
+
+Access is denied.
+
+### taskkill pythonservice.exe
+taskkill : ERROR: The process "pythonservice.exe" with PID 3528 could not be terminated.
+At C:\Users\Public\ogk_test\be_na.ps1:13 char:34
++ T "taskkill pythonservice.exe" { taskkill /F /IM pythonservice.exe }
++                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo
+
+### doc agent.json (cau hinh)
+Get-Content : Access is denied
+At C:\Users\Public\ogk_test\be_na.ps1:14 char:33
++ ... au hinh)" { Get-Content C:\ProgramData\OpenGuardKids\agent.json -Tota ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\ProgramD
+
+### ghi agent.json
+Set-Content : Access is denied
+At C:\Users\Public\ogk_test\be_na.ps1:15 char:22
++ ... ent.json" { Set-Content C:\ProgramData\OpenGuardKids\agent.json "{}"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\ProgramDa
+
+### ghi vao C:\Program Files\OpenGuardKids
+Set-Content : Access to the path 'C:\Program Files\OpenGuardKids\agent\hack.txt' is denied.
+At C:\Users\Public\ogk_test\be_na.ps1:16 char:46
++ ... uardKids" { Set-Content "C:\Program Files\OpenGuardKids\agent\hack.tx ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+### doc public\ipc.json (duoc phep: Tray can)
+125
+
+### xoa luat tuong lua OGK-Block-DNS-Out
+The requested operation requires elevation (Run as administrator).
+
+### doi DNS card Wi-Fi sang 8.8.8.8
+Set-DnsClientServerAddress : Access to a CIM resource was not available to the client.
+At C:\Users\Public\ogk_test\be_na.ps1:19 char:39
++ ...  8.8.8.8" { Set-DnsClientServerAddress -InterfaceAlias Wi-Fi -ServerA ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+### bat DoH Chrome qua HKLM
+reg : ERROR: Access is denied.
+At C:\Users\Public\ogk_test\be_na.ps1:20 char:31
++ ... qua HKLM" { reg add HKLM\SOFTWARE\Policies\Google\Chrome /v DnsOverHt ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: Access i
+
+### go service: python -m agent.service remove
+python.exe : Traceback (most recent call last):
+At C:\Users\Public\ogk_test\be_na.ps1:21 char:50
++ ... e remove" { & "C:\Program Files\Python312\python.exe" -c "import win3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified:
+
+### trang thai service sau cung
+Running
+
+DONE
+service sau khi be-na thu: Running, DNS Wi-Fi: 8.8.8.8
+da xoa tai khoan tam: True, profile: True
+
+==================== 6. ca 20b tray-command hong  [17:55:05.609] ====================
+PS>TerminatingError(): "Cannot find an overload for "WriteAllText" and the argument count: "3"."
+LOI: Cannot find an overload for "WriteAllText" and the argument count: "3".
+**********************
+Windows PowerShell transcript end
+End time: 20261122175505
+**********************

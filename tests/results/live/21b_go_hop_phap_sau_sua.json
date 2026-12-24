@@ -1,0 +1,18 @@
+{
+  "enroll": {
+    "enrolled": true,
+    "device_id": 4
+  },
+  "sai_mat_khau": {
+    "ok": false,
+    "error": "wrong_password"
+  },
+  "so_dong_uninstall_failed_sau_1_lan_sai": 1,
+  "dung_mat_khau": {
+    "ok": true
+  },
+  "audit": [
+    "device.uninstall",
+    "device.uninstall_failed"
+  ]
+}

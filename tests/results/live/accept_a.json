@@ -1,0 +1,15 @@
+{
+  "23_F3_nghi_mat": {
+    "thong_bao": [
+      {
+        "seq": 44,
+        "type": "notify",
+        "kind": "eye_break",
+        "message": "Nghỉ mắt 20-20-20: em hãy nhìn một vật ở xa khoảng 6 mét trong 20 giây nhé!",
+        "every_minutes": 1
+      }
+    ],
+    "sau_sec": 60.1,
+    "co_thao_tac_used_tang": 61
+  }
+}

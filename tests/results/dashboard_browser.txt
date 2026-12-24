@@ -1,0 +1,15 @@
+PASS · Đăng nhập + báo cáo ngày/tuần từ API thật
+PASS · Phiên cookie HttpOnly + SameSite=Lax, chặn CSRF, tải lại trang vẫn đăng nhập
+PASS · Xuất CSV bằng phiên cookie
+PASS · Sửa và lưu quota + lưới lịch 7×48
+PASS · Duyệt lời nhắn và tạo lệnh thêm giờ
+PASS · Giao nhiệm vụ và thưởng giờ
+PASS · Tạo mã ghép đôi + đếm ngược + lệnh khẩn ngoại tuyến + tạm nghỉ 2 giờ có xác nhận
+PASS · Thêm hồ sơ và hiển thị tên không thực thi HTML
+PASS · Màn hình trẻ: báo cáo + luật + nhật ký
+PASS · Nhật ký và quyền riêng tư
+PASS · Responsive 390px không tràn ngang
+PASS · Đăng xuất xóa cookie và vô hiệu phiên phía máy chủ
+PASS · Bật TOTP 2 bước, đăng nhập lại bắt buộc nhập mã
+PASS · Xóa tài khoản vĩnh viễn, đăng nhập lại bị từ chối
+14 browser scenarios passed; no JavaScript errors.

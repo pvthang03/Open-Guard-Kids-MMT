@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#184d3e">
+  <meta name="description" content="OpenGuard Kids — cùng con xây dựng thói quen sử dụng máy tính an toàn.">
+  <title>OpenGuard Kids · Cùng con lớn lên</title>
+  <link rel="icon" type="image/svg+xml" href="/dashboard/favicon.svg">
+  <link rel="stylesheet" href="/dashboard/style.css">
+  <script type="module" src="/dashboard/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+
+  <!-- Màn hình đăng nhập / đăng ký -->
+  <div id="login" class="login-layout">
+    <section class="welcome">
+      <a class="brand" href="/">◈ <span>OpenGuard <b>Kids</b></span></a>
+      <div>
+        <span class="eyebrow">AN TOÀN HƠN, CÙNG NHAU</span>
+        <h1>Một chút cân bằng.<br>Một ngày thật vui.</h1>
+        <p>Đồng hành cùng con trong thế giới số.<br>Rõ ràng với con, an tâm cho bố mẹ.</p>
+        <div class="illustration" aria-hidden="true">
+          <span class="orbit">✳</span>
+          <div class="monitor">
+            <span>Học một chút.</span>
+            <strong>Chơi một chút.</strong>
+            <span>Lớn lên mỗi ngày. ☀</span>
+          </div>
+          <span class="leaf">❧</span>
+        </div>
+      </div>
+      <p class="fine">Không đọc tin nhắn. Không ghi phím. Không chụp màn hình.</p>
+    </section>
+    <section class="login-panel">
+      <div class="login-card">
+        <span class="eyebrow">GÓC CỦA PHỤ HUYNH</span>
+        <h2>Chào mừng bố mẹ.</h2>
+        <p class="muted">Cùng con tạo nên những thói quen tốt.</p>
+        <form id="auth-form">
+          <label>Email<input name="email" type="email" autocomplete="username" placeholder="ban@example.com"
+            required maxlength="254"></label>
+          <label>Mật khẩu<input name="password" type="password" autocomplete="current-password" required
+            minlength="10" maxlength="128" placeholder="Ít nhất 10 ký tự"></label>
+          <label id="otp-label" hidden>Mã xác thực 2 bước<input name="otp" inputmode="numeric"
+            autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6"
+            placeholder="6 số trong ứng dụng xác thực"></label>
+          <p id="auth-error" class="error" role="alert"></p>
+          <button class="primary wide" type="submit">Đăng nhập <span>↗</span></button>
+        </form>
+        <button id="auth-toggle" class="text-button">Chưa có tài khoản? Đăng ký</button>
+        <p class="fine">Dùng trên thiết bị của trẻ do bạn giám hộ. Con luôn biết ứng dụng đang hoạt động.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Không gian làm việc sau khi đăng nhập -->
+  <div id="workspace" class="workspace" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="/">◈ <span>OpenGuard <b>Kids</b></span></a>
+      <span class="nav-label">KHÔNG GIAN GIA ĐÌNH</span>
+      <nav aria-label="Điều hướng chính" id="navigation">
+        <button data-page="overview">◷ <span>Tổng quan</span></button>
+        <button data-page="devices">▣ <span>Con & thiết bị</span></button>
+        <button data-page="policy">▦ <span>Luật gia đình</span></button>
+        <button data-page="requests">☏ <span>Lời nhắn của con</span></button>
+        <button data-page="audit">≡ <span>Nhật ký thay đổi</span></button>
+        <button data-page="child">☀ <span>Góc của con</span></button>
+        <button data-page="privacy">♡ <span>Quyền riêng tư</span></button>
+      </nav>
+      <div class="sidebar-note">
+        <span>♡</span>
+        <strong>Đồng hành, không giám sát lén.</strong>
+        <p>Con thấy cùng báo cáo và biết vì sao một giới hạn được đặt ra.</p>
+      </div>
+      <button id="logout" class="logout">↪ Đăng xuất</button>
+    </aside>
+    <div class="content">
+      <header class="topbar">
+        <span class="muted">Gia đình / <span id="breadcrumb">Tổng quan</span></span>
+        <div class="family-selector">
+          <label for="child-select">Đang đồng hành cùng</label>
+          <select id="child-select" aria-label="Chọn con"></select>
+          <button id="refresh" title="Làm mới" aria-label="Làm mới dữ liệu">↻</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer>OpenGuard Kids <span>Minh bạch với con · An tâm mỗi ngày</span></footer>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <h2 id="confirm-title">Xác nhận</h2>
+      <p id="confirm-message"></p>
+      <div class="actions">
+        <button value="cancel">Quay lại</button>
+        <button value="confirm" class="danger">Xác nhận</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>Vui lòng bật JavaScript để sử dụng OpenGuard Kids.</noscript>
+</body>
+</html>

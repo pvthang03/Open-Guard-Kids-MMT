@@ -1,0 +1,61 @@
+domain,group,expected,note
+moet.gov.vn,education,allow,Bộ GD&ĐT (NT6)
+hcmus.edu.vn,education,allow,trường đại học (edu.vn)
+vnedu.vn,education,allow,sổ liên lạc điện tử (NT6)
+olm.vn,education,allow,học trực tuyến
+hocmai.vn,education,allow,học trực tuyến
+vietjack.com,education,allow,lời giải bài tập
+loigiaihay.com,education,allow,lời giải bài tập
+www.khanacademy.org,education,allow,học trực tuyến (tên miền con)
+vi.wikipedia.org,education,allow,bách khoa (tên miền con)
+duolingo.com,education,allow,học ngoại ngữ
+scratch.mit.edu,education,allow,lập trình cho trẻ
+studio.code.org,education,allow,lập trình cho trẻ (tên miền con)
+britannica.com,education,allow,bách khoa
+www.oxfordlearnersdictionaries.com,education,allow,từ điển
+dictionary.cambridge.org,education,allow,từ điển
+laban.vn,education,allow,từ điển tiếng Việt
+gutenberg.org,education,allow,thư viện số
+quizlet.com,education,allow,ôn tập
+classroom.google.com,education,allow,lớp học trực tuyến
+natgeokids.com,education,allow,khoa học cho trẻ
+youtubekids.com,entertainment,allow,video thiếu nhi
+pbskids.org,entertainment,allow,video thiếu nhi
+cartoonnetwork.com,entertainment,allow,phim hoạt hình
+nickjr.com,entertainment,allow,phim hoạt hình
+sesamestreet.org,entertainment,allow,chương trình thiếu nhi
+vtv.vn,entertainment,allow,truyền hình
+zingmp3.vn,entertainment,allow,âm nhạc
+nxbkimdong.com.vn,entertainment,allow,truyện tranh giáo dục (nhóm education)
+lego.com,entertainment,allow,đồ chơi
+disney.com,entertainment,allow,phim hoạt hình
+facebook.com,social_network,block,mạng xã hội
+www.instagram.com,social_network,block,mạng xã hội (tên miền con)
+tiktok.com,social_network,block,mạng xã hội
+twitter.com,social_network,block,mạng xã hội
+reddit.com,social_network,block,diễn đàn
+discord.com,social_network,block,trò chuyện
+snapchat.com,social_network,block,mạng xã hội
+pinterest.com,social_network,block,mạng xã hội
+roblox.com,games,allow_budget,trò chơi (ngân sách 45 phút)
+www.minecraft.net,games,allow_budget,trò chơi
+poki.com,games,allow_budget,trò chơi web
+friv.com,games,allow_budget,trò chơi web
+coolmathgames.com,games,allow_budget,trò chơi web
+chess.com,games,allow_budget,cờ vua
+store.steampowered.com,games,allow_budget,cửa hàng game (tên miền con)
+dns.google,doh,nxdomain,điểm cuối DoH Google
+cloudflare-dns.com,doh,nxdomain,điểm cuối DoH Cloudflare
+dns.quad9.net,doh,nxdomain,điểm cuối DoH Quad9
+doh.opendns.com,doh,nxdomain,điểm cuối DoH OpenDNS
+dns.nextdns.io,doh,nxdomain,điểm cuối DoH NextDNS
+restricted-sim-01.example,simulated,block,miền mô phỏng trung tính
+www.restricted-sim-02.example,simulated,block,miền mô phỏng (tên miền con)
+cdn.restricted-sim-03.example,simulated,block,miền mô phỏng (tên miền con)
+restricted-sim-04.example,simulated,block,miền mô phỏng
+restricted-sim-05.example,simulated,block,miền mô phỏng
+a.b.restricted-sim-06.example,simulated,block,miền mô phỏng (con nhiều cấp)
+restricted-sim-07.example,simulated,block,miền mô phỏng
+site.ogk-blocked.test,simulated,block,vùng mô phỏng .test
+blocked-test.example,simulated,block,miền mô phỏng (dùng trong seed server)
+sample-blocked.example,simulated,block,miền mô phỏng (dùng trong seed server)

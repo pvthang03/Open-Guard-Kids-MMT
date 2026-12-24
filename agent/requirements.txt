@@ -1,0 +1,10 @@
+# OGK-Agent - thu vien chay that (Windows 10/11 x64, Python 3.11+)
+# Phan Service (Hung). Tray UI (Vinh) bo sung thu vien cua minh ben duoi.
+# (Chi dung ky tu ASCII: pip doc file nay bang bang ma mac dinh cua Windows.)
+pywin32>=306 ; sys_platform == "win32"   # Windows Service, DPAPI, ACL, phien nguoi dung (WTS)
+psutil>=5.9                              # liet ke / ket thuc tien trinh, tra PID cua ket noi IPC
+websocket-client>=1.7                    # kenh lenh khan WebSocket (socket TLS da ghim chung chi)
+pystray>=0.19.5 ; sys_platform == "win32" # bieu tuong Tray minh bach, chay bang tai khoan cua tre
+Pillow>=10 ; sys_platform == "win32"      # ve icon Tray, khong can tai nguyen ben ngoai
+
+# Chi de chay test: pip install -r ../tests/requirements.txt

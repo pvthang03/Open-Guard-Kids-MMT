@@ -1,0 +1,42 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Bí mật: KHÔNG BAO GIỜ commit ──
+.env
+*.pem
+*.key
+*.pfx
+
+# ── Database (SQLite + file WAL) ──
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# ── Node / Frontend ──
+node_modules/
+dist/
+build/
+
+# demo/video.mp4 là sản phẩm nộp -> nộp qua Drive/Moodle nếu > 100 MB
+
+# ── IDE / OS ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Chỉ để hỗ trợ nhóm, KHÔNG nộp, không đưa lên GitHub ──
+# OTHERS/: hướng dẫn nội bộ, nguồn Markdown M1-M6, script dựng PDF/video, đề bài, đánh giá thành viên
+# .claude/: nhật ký làm việc với Claude Code
+OTHERS/
+.claude/

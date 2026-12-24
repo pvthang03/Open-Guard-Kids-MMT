@@ -1,0 +1,53 @@
+{
+  "03_02_quota": {
+    "quota_phut": 0,
+    "extra_hom_nay_sec": 2700,
+    "remaining_luc_dau_sec": 2239,
+    "thong_bao": [
+      {
+        "kind": "warning",
+        "t_sec": 1639.5,
+        "msg": "Còn 10 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"
+      },
+      {
+        "kind": "warning",
+        "t_sec": 1938.7,
+        "msg": "Còn 5 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"
+      },
+      {
+        "kind": "warning",
+        "t_sec": 2179.6,
+        "msg": "Còn 1 phút nữa là hết giờ dùng máy hôm nay. Em nhớ lưu bài nhé!"
+      },
+      {
+        "kind": "grace",
+        "t_sec": 2238.8,
+        "msg": "Hết giờ rồi! Em có 60 giây để lưu bài trước khi máy khóa."
+      },
+      {
+        "kind": "locked",
+        "t_sec": 2299.0,
+        "msg": "Hôm nay em đã dùng hết thời gian dùng máy. Hẹn em ngày mai nhé!"
+      }
+    ],
+    "khoa_luc_sec": 2299.4,
+    "an_han_thuc_te_sec": 60.6,
+    "used_tang": 2299,
+    "wall_den_luc_khoa_sec": 2299.4,
+    "state_luc_khoa": "locked",
+    "khoi_phuc_quota_sau_sec": 0.10186270000122022
+  },
+  "16_lock_now": {
+    "khoa_sau_sec": 1.908
+  },
+  "04_lich": {
+    "tat_khung": "thu 8 khung 17:30",
+    "agent_nhan_luat_sau_sec": 0.18027320000146574,
+    "khoa_sau_khi_luu_sec": null,
+    "khoa_sau_khi_agent_nhan_luat_sec": null
+  },
+  "05b_win_L": {
+    "used_tang_trong_60s_khoa": 0,
+    "state": "ok"
+  }
+}

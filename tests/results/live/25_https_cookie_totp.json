@@ -1,0 +1,17 @@
+{
+  "cookie_ogk_session": {
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax",
+    "het_han_sau_gio": 12.0,
+    "path": "/"
+  },
+  "js_doc_duoc_cookie": false,
+  "token_trong_storage": 0,
+  "POST_thieu_CSRF": 403,
+  "giao_thuc": "https:",
+  "sau_dang_xuat_con_cookie": false,
+  "dang_nhap_lai_doi_ma_6_so": true,
+  "nhap_ma_dung_vao_duoc": true,
+  "thoi_diem": "2026-11-22T09:53:22+00:00"
+}

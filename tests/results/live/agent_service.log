@@ -1,0 +1,143 @@
+2026-11-22 16:31:45,034 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 16:31:45,034 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 16:31:45,034 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: False, policy v0)
+2026-11-22 16:31:46,051 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 16:31:46,772 INFO ogk.agent: Đã ghép đôi: device_id=2
+2026-11-22 16:31:46,919 INFO ogk.agent: Áp policy v3 (trước: v0)
+2026-11-22 16:31:47,061 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 23112)
+2026-11-22 16:31:50,072 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 16:32:07,891 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 1 (pid 13348)
+2026-11-22 16:34:23,870 INFO ogk.agent: Áp policy v4 (trước: v3)
+2026-11-22 16:34:24,095 INFO ogk.agent: Áp policy v5 (trước: v4)
+2026-11-22 16:34:53,543 INFO ogk.agent: Áp policy v6 (trước: v5)
+2026-11-22 16:34:53,730 INFO ogk.agent: Áp policy v7 (trước: v6)
+2026-11-22 16:34:53,977 INFO ogk.agent: Lệnh #1 ADD_TIME_15M nhận qua ws, trễ 0.03 s
+2026-11-22 16:34:54,176 INFO ogk.agent: Áp policy v8 (trước: v7)
+2026-11-22 16:34:54,444 INFO ogk.agent: Áp policy v9 (trước: v8)
+2026-11-22 16:34:54,662 INFO ogk.agent: Lệnh #2 PAUSE_2H nhận qua ws, trễ 0.03 s
+2026-11-22 16:34:54,662 INFO ogk.agent: Tạm nghỉ của phụ huynh tới 2026-11-22T11:34:54Z
+2026-11-22 16:35:14,763 INFO ogk.agent: Lệnh #3 RESUME_CONTROL nhận qua ws, trễ 0.02 s
+2026-11-22 16:35:14,763 INFO ogk.agent: Kết thúc tạm nghỉ của phụ huynh (parent)
+2026-11-22 16:35:14,877 INFO ogk.agent: Lệnh #4 ADD_TIME_15M nhận qua ws, trễ 0.02 s
+2026-11-22 16:35:14,877 INFO ogk.agent: Lệnh #5 ADD_TIME_15M nhận qua ws, trễ 0.02 s
+2026-11-22 16:35:58,113 INFO ogk.agent: Áp policy v10 (trước: v9)
+2026-11-22 16:36:18,565 INFO ogk.agent: Áp policy v11 (trước: v10)
+2026-11-22 16:37:01,327 INFO ogk.agent: Áp policy v12 (trước: v11)
+2026-11-22 16:37:02,405 INFO ogk.apps: Đã chặn game.exe (pid 21496): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 16:37:04,433 INFO ogk.apps: Đã chặn game1.exe (pid 11284): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 16:37:08,499 INFO ogk.apps: Đã chặn game2.exe (pid 20288): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 16:37:12,559 INFO ogk.apps: Đã chặn game3.exe (pid 8620): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 16:37:17,746 INFO ogk.agent: Áp policy v13 (trước: v12)
+2026-11-22 16:37:26,871 INFO ogk.agent: Áp policy v14 (trước: v13)
+2026-11-22 16:39:57,190 INFO ogk.agent: Áp policy v15 (trước: v14)
+2026-11-22 16:41:20,770 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 1 (pid 20904)
+2026-11-22 16:41:21,087 INFO ogk.agent: Lệnh #6 WIPE_LOCAL_DATA nhận qua ws, trễ 0.04 s
+2026-11-22 16:41:21,087 INFO ogk.agent: Đã xóa dữ liệu cục bộ theo yêu cầu của phụ huynh
+2026-11-22 16:44:58,753 INFO ogk.agent: Áp policy v16 (trước: v15)
+2026-11-22 16:45:59,007 INFO ogk.agent: Áp policy v17 (trước: v16)
+2026-11-22 16:46:46,093 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 16:49:40,388 INFO ogk.agent: Áp policy v18 (trước: v17)
+2026-11-22 16:52:18,922 INFO ogk.agent: Áp policy v19 (trước: v18)
+2026-11-22 16:52:22,133 INFO ogk.agent: Áp policy v20 (trước: v19)
+2026-11-22 17:01:46,108 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 17:16:46,102 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 17:30:44,701 INFO ogk.agent: Áp policy v21 (trước: v20)
+2026-11-22 17:30:50,754 INFO ogk.agent: Lệnh #7 LOCK_NOW nhận qua ws, trễ 0.03 s
+2026-11-22 17:30:54,642 INFO ogk.agent: Lệnh #8 UNLOCK nhận qua ws, trễ 0.02 s
+2026-11-22 17:31:01,785 INFO ogk.agent: Áp policy v22 (trước: v21)
+2026-11-22 17:31:46,114 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 17:32:01,993 INFO ogk.agent: Áp policy v23 (trước: v22)
+2026-11-22 17:33:45,405 INFO ogk.agent: Áp policy v24 (trước: v23)
+2026-11-22 17:33:45,556 INFO ogk.agent: Áp policy v25 (trước: v24)
+2026-11-22 17:35:03,974 INFO ogk.agent: Áp policy v26 (trước: v25)
+2026-11-22 17:36:06,807 INFO ogk.agent: Áp policy v27 (trước: v26)
+2026-11-22 17:46:46,080 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 17:50:11,351 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 17:50:14,033 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 17:50:14,033 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 17:50:14,040 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: True, policy v27)
+2026-11-22 17:50:14,068 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 17:50:15,841 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 23300)
+2026-11-22 17:50:15,841 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 14:50:36,087 WARNING ogk.agent: Phát hiện chỉnh đồng hồ hệ thống: -10800 giây — quota KHÔNG đổi (đếm bằng monotonic)
+2026-11-22 14:51:14,233 WARNING ogk.agent: Ngừng giám sát: revoked
+2026-11-22 17:52:02,258 WARNING ogk.agent: Phát hiện chỉnh đồng hồ hệ thống: +10805 giây — quota KHÔNG đổi (đếm bằng monotonic)
+2026-11-22 17:54:57,274 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 17:54:57,276 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 17:54:57,277 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: False, policy v0)
+2026-11-22 17:54:58,284 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 18:00:38,588 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 18:00:40,253 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 18:00:40,255 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 18:00:40,255 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: False, policy v0)
+2026-11-22 18:00:41,218 INFO ogk.agent: Đã ghép đôi: device_id=3
+2026-11-22 18:00:41,267 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 12520)
+2026-11-22 18:00:41,267 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 18:00:41,288 INFO ogk.agent: Áp policy v2 (trước: v0)
+2026-11-22 18:00:45,310 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 15:00:56,847 WARNING ogk.agent: Phát hiện chỉnh đồng hồ hệ thống: -10800 giây — quota KHÔNG đổi (đếm bằng monotonic)
+2026-11-22 18:02:38,271 WARNING ogk.agent: Phát hiện chỉnh đồng hồ hệ thống: +10800 giây — quota KHÔNG đổi (đếm bằng monotonic)
+2026-11-22 18:03:47,211 WARNING ogk.agent: DNS của card [8] đã bị đổi — đặt lại 127.0.0.1 (M3: đổi DNS thủ công)
+2026-11-22 18:03:50,807 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 18:03:54,069 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 18:03:54,072 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 18:03:54,072 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: True, policy v2)
+2026-11-22 18:03:54,100 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 18:03:55,993 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 9124)
+2026-11-22 18:03:55,993 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 18:05:22,474 ERROR ogk.winsys: Không mở được tiến trình trong phiên 1: C:\khong-ton-tai.exe
+Traceback (most recent call last):
+  File "C:\Program Files\OpenGuardKids\agent\service\winsys.py", line 176, in launch_in_session
+    h_proc, h_thread, pid, _tid = win32process.CreateProcessAsUser(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.error: (2, 'CreateProcessAsUser', 'The system cannot find the file specified.')
+2026-11-22 18:05:22,475 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 1 (pid None)
+2026-11-22 18:05:52,918 ERROR ogk.winsys: Không mở được tiến trình trong phiên 1: C:\khong-ton-tai.exe
+Traceback (most recent call last):
+  File "C:\Program Files\OpenGuardKids\agent\service\winsys.py", line 176, in launch_in_session
+    h_proc, h_thread, pid, _tid = win32process.CreateProcessAsUser(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.error: (2, 'CreateProcessAsUser', 'The system cannot find the file specified.')
+2026-11-22 18:05:52,919 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 2 (pid None)
+2026-11-22 18:06:23,406 ERROR ogk.winsys: Không mở được tiến trình trong phiên 1: C:\khong-ton-tai.exe
+Traceback (most recent call last):
+  File "C:\Program Files\OpenGuardKids\agent\service\winsys.py", line 176, in launch_in_session
+    h_proc, h_thread, pid, _tid = win32process.CreateProcessAsUser(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.error: (2, 'CreateProcessAsUser', 'The system cannot find the file specified.')
+2026-11-22 18:06:23,407 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 3 (pid None)
+2026-11-22 18:06:53,901 ERROR ogk.agent: Không hiển thị được biểu tượng khay sau 3 lần thử — Agent TỰ DỪNG (không chạy ẩn)
+2026-11-22 18:06:53,901 INFO ogk.agent: OGK-Agent dừng (lý do: tray_missing)
+2026-11-22 18:07:02,040 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 18:07:02,041 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 18:07:02,042 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: True, policy v2)
+2026-11-22 18:07:02,070 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 18:07:03,897 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 16816)
+2026-11-22 18:07:03,897 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 18:07:24,128 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 1 (pid 22992)
+2026-11-22 18:08:04,371 INFO ogk.agent: Áp policy v3 (trước: v2)
+2026-11-22 18:08:04,808 INFO ogk.apps: Đã chặn game.exe (pid 10520): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 18:08:25,361 INFO ogk.agent: Áp policy v4 (trước: v3)
+2026-11-22 18:09:53,061 INFO ogk.agent: Áp policy v5 (trước: v4)
+2026-11-22 18:09:54,744 INFO ogk.apps: Đã chặn game.exe (pid 17564): blacklist/sleep.exe [khớp SHA-256]
+2026-11-22 18:09:55,810 INFO ogk.agent: Áp policy v6 (trước: v5)
+2026-11-22 18:10:34,378 WARNING ogk.ws: Server báo thiết bị đã bị gỡ (4403)
+2026-11-22 18:10:34,378 WARNING ogk.agent: Ngừng giám sát: revoked
+2026-11-22 18:10:38,218 INFO ogk.agent: Đã ghép đôi: device_id=3
+2026-11-22 18:10:38,318 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 18:10:38,361 INFO ogk.agent: Áp policy v2 (trước: v0)
+2026-11-22 18:10:41,988 WARNING ogk.agent: DNS của card [8] đã bị đổi — đặt lại 127.0.0.1 (M3: đổi DNS thủ công)
+2026-11-22 18:10:50,281 WARNING ogk.ws: Server báo thiết bị đã bị gỡ (4403)
+2026-11-22 18:10:50,281 WARNING ogk.agent: Ngừng giám sát: uninstalled
+2026-11-22 18:10:50,282 INFO ogk.agent: OGK-Agent dừng (lý do: uninstalled)
+2026-11-22 18:12:40,936 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:47653
+2026-11-22 18:12:40,938 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 53), ('::1', 53)]
+2026-11-22 18:12:40,938 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: False, policy v0)
+2026-11-22 18:12:41,753 INFO ogk.agent: Đã ghép đôi: device_id=4
+2026-11-22 18:12:41,822 INFO ogk.agent: Đã mở probe trong phiên 1 (pid 25416)
+2026-11-22 18:12:41,822 WARNING ogk.agent: Tài khoản đang dùng máy (Admin) thuộc nhóm Administrators — trái yêu cầu F5, phụ huynh cần chuyển sang tài khoản thường
+2026-11-22 18:12:41,825 INFO ogk.agent: Áp policy v2 (trước: v0)
+2026-11-22 18:12:45,995 INFO ogk.ws: WebSocket đã kết nối
+2026-11-22 18:12:50,235 WARNING ogk.ws: Server báo thiết bị đã bị gỡ (4403)
+2026-11-22 18:12:50,235 WARNING ogk.agent: Ngừng giám sát: uninstalled
+2026-11-22 18:12:50,236 INFO ogk.agent: OGK-Agent dừng (lý do: uninstalled)

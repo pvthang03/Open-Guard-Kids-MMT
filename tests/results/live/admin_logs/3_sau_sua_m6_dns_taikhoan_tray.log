@@ -1,0 +1,89 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261122180038
+Username: <an>
+RunAs User: <an>
+Configuration Name: 
+Machine: <an>
+Host Application: <an>
+Process ID: <an>
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is <thu-muc-tam>\live\admin2b.log
+
+==================== A. tra DNS Wi-Fi ve DHCP (sau lan thu truoc) + cap nhat ban sua vao Program Files  [18:00:38.168] ====================
+DNS Wi-Fi: 192.168.88.1
+
+==================== B. ghep doi lai  [18:00:40.588] ====================
+{"enrolled": true, "device_id": 3}
+DNS Wi-Fi = 127.0.0.1 sau 4.3 s
+status: {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 15, "quota_sec": 86400, "remaining_sec": 86385, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 2, "trusted_time": "2026-11-22T11:00:55Z", "child_account_is_admin": true}
+
+==================== C. M6 lui dong ho 3 gio (sau ban sua)  [18:00:55.662] ====================
+status truoc: {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 15, "quota_sec": 86400, "remaining_sec": 86385, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 2, "trusted_time": "2026-11-22T11:00:55Z", "child_account_is_admin": true}
+da lui gio: 11/22/2026 15:00:55
+t+10s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 26, "quota_sec": 86400, "remaining_sec": 86374, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 5, "trusted_time": "2026-11-22T11:01:06Z", "child_account_is_admin": true}
+t+20s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 36, "quota_sec": 86400, "remaining_sec": 86364, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 6, "trusted_time": "2026-11-22T11:01:16Z", "child_account_is_admin": true}
+t+30s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 46, "quota_sec": 86400, "remaining_sec": 86354, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 8, "trusted_time": "2026-11-22T11:01:26Z", "child_account_is_admin": true}
+t+41s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 56, "quota_sec": 86400, "remaining_sec": 86344, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:00:45Z", "offline_mode": null, "queued_events": 11, "trusted_time": "2026-11-22T11:01:36Z", "child_account_is_admin": true}
+t+51s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 66, "quota_sec": 86400, "remaining_sec": 86334, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 0, "trusted_time": "2026-11-22T08:01:46Z", "child_account_is_admin": true}
+t+61s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 77, "quota_sec": 86400, "remaining_sec": 86323, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 1, "trusted_time": "2026-11-22T08:01:56Z", "child_account_is_admin": true}
+t+71s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 87, "quota_sec": 86400, "remaining_sec": 86313, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 3, "trusted_time": "2026-11-22T08:02:07Z", "child_account_is_admin": true}
+t+81s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 97, "quota_sec": 86400, "remaining_sec": 86303, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 4, "trusted_time": "2026-11-22T08:02:17Z", "child_account_is_admin": true}
+t+91s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 107, "quota_sec": 86400, "remaining_sec": 86293, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 4, "trusted_time": "2026-11-22T08:02:27Z", "child_account_is_admin": true}
+t+102s {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 117, "quota_sec": 86400, "remaining_sec": 86283, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T08:01:45Z", "offline_mode": null, "queued_events": 4, "trusted_time": "2026-11-22T08:02:37Z", "child_account_is_admin": true}
+da tra gio: 11/22/2026 18:02:37
+status sau khi tra gio: {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 132, "quota_sec": 86400, "remaining_sec": 86268, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:02:45Z", "offline_mode": null, "queued_events": 1, "trusted_time": "2026-11-22T11:02:52Z", "child_account_is_admin": true}
+
+==================== D. M3 #1 doi DNS Wi-Fi sang 8.8.8.8  [18:02:52.814] ====================
+ngay sau khi doi: 8.8.8.8
+nslookup he thong luc DNS=8.8.8.8: nslookup : Non-authoritative answer: At <thu-muc-tam>\live\admin 2b_tests.ps1:48 char:47 + ... .8.8: " + ((nslookup -timeout=2 -retry=1 restricted-sim-01.example 2> ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (Non-authoritative answer::String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: localhost.lan Address: ::1 Name: restricted-sim-01.example Addresses: :: 0.0.0.0
+Agent dat lai DNS=127.0.0.1 sau 54.6 s
+
+==================== E. M3 #8 tai khoan thuong: DNS van bi loc  [18:03:47.464] ====================
+user=<MAY>\ogk-be-na
+restricted-sim-01.example: nslookup : Non-authoritative answer: At C:\Users\Public\ogk_test\be_na_dns.ps1:3 char:41 + ... mple: " + ((nslookup -timeout=2 restricted-sim-01.example 2>&1 | Out- ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (Non-authoritative answer::String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: localhost.lan Address: ::1 Name: restricted-sim-01.example Addresses: :: 0.0.0.0
+www.facebook.com: nslookup : Non-authoritative answer: At C:\Users\Public\ogk_test\be_na_dns.ps1:4 char:32 + ... facebook.com: " + ((nslookup -timeout=2 www.facebook.com 2>&1 | Out-S ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (Non-authoritative answer::String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: localhost.lan Address: ::1 Name: www.facebook.com Addresses: :: 0.0.0.0
+hcmus.edu.vn: nslookup : Non-authoritative answer: At C:\Users\Public\ogk_test\be_na_dns.ps1:5 char:28 + ... += "hcmus.edu.vn: " + ((nslookup -timeout=2 hcmus.edu.vn 2>&1 | Out-S ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (Non-authoritative answer::String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: localhost.lan Address: ::1 Name: hcmus.edu.vn Address: 123.21.32.1
+
+da xoa tai khoan tam: True, profile: True
+
+==================== F. ca 20b tray-command hong -> Agent tu dung + tra mang  [18:03:50.741] ====================
+tray_command = C:\khong-ton-tai.exe
+WARNING: Waiting for service 'OpenGuard Kids Agent (OGKAgent)' to stop...
+da kill Tray pid 20904
+service: Stopped sau 177 s
+DNS Wi-Fi sau khi Agent tu dung: 192.168.88.1
+Luat OGK-*: 0
+Chrome DoH policy con: False
+2026-11-22 17:50:11,351 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 18:00:38,588 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 18:03:50,807 INFO ogk.agent: OGK-Agent dừng (lý do: service_stop)
+2026-11-22 18:05:22,475 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 1 (pid None)
+2026-11-22 18:05:52,919 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 2 (pid None)
+2026-11-22 18:06:23,407 WARNING ogk.agent: Tray UI chưa chạy — mở lại lần 3 (pid None)
+2026-11-22 18:06:53,901 ERROR ogk.agent: Không hiển thị được biểu tượng khay sau 3 lần thử — Agent TỰ DỪNG (không chạy ẩn)
+2026-11-22 18:06:53,901 INFO ogk.agent: OGK-Agent dừng (lý do: tray_missing)
+tray_command = None
+khoi dong lai: DNS=127.0.0.1 sau 4.4 s
+status: {"enrolled": true, "device_id": 3, "state": "ok", "lock_reason": null, "paused_until": null, "used_sec": 379, "quota_sec": 86400, "remaining_sec": 86021, "grace_left_sec": 0, "schedule_allowed_now": true, "categories": {}, "policy_version": 2, "server_online": true, "ws_connected": true, "last_sync": "2026-11-22T11:07:02Z", "offline_mode": null, "queued_events": 2, "trusted_time": "2026-11-22T11:07:11Z", "child_account_is_admin": true}
+
+==================== G. dong bo gio  [18:07:11.819] ====================
+Sending resync command to local computer
+The computer did not resync because no time data was available.
+Tracking time.windows.com [52.148.114.188:123].
+Collecting 2 samples.
+The current time is 11/22/2026 6:07:31 PM.
+18:07:31, +00.0187699s
+18:07:33, +00.0190794s
+**********************
+Windows PowerShell transcript end
+End time: 20261122180733
+**********************

@@ -1,0 +1,10 @@
+# OGK-Server - thu vien chay that (Python 3.11+)
+# (Chi dung ky tu ASCII: pip doc file nay bang bang ma mac dinh cua Windows.)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+SQLAlchemy>=2.0.30
+pydantic[email]>=2.7
+passlib[argon2]>=1.7.4   # bam mat khau Argon2id
+PyJWT>=2.8               # Access / Refresh token
+cryptography>=42         # AES-GCM
+alembic>=1.13            # migration luoc do CSDL (server/migrations)

@@ -1,0 +1,53 @@
+{
+  "26_xoa_tai_khoan": {
+    "truoc": {
+      "enrolled": true,
+      "dns": "127.0.0.1",
+      "fw": "7"
+    },
+    "server_xoa": {
+      "children": 1,
+      "devices": 1,
+      "events": 71
+    },
+    "agent_bo_ghep_doi_sau_sec": 0.1,
+    "dns_tra_lai_sau_sec": 1.3,
+    "sau": {
+      "enrolled": false,
+      "dns": "192.168.88.1",
+      "fw": "0"
+    },
+    "dang_nhap_lai": "POST /auth/parent/login -> 401 b'{\"detail\":\"Email ho\\xe1\\xba\\xb7c m\\xe1\\xba\\xadt"
+  },
+  "ghep_doi_lai": {
+    "enroll": {
+      "enrolled": true,
+      "device_id": 3
+    },
+    "dns_127_sau_sec": 3.9,
+    "fw": "0"
+  },
+  "21_go_hop_phap": {
+    "sai_mat_khau": {
+      "ok": false,
+      "error": "wrong_password"
+    },
+    "van_ghep_doi_sau_khi_sai": true,
+    "audit_sau_khi_sai": [
+      "device.uninstall_failed",
+      "device.uninstall_failed"
+    ],
+    "dung_mat_khau": {
+      "ok": true
+    },
+    "dns_tra_lai_sau_sec": 1.3,
+    "dns_sau": "192.168.88.1",
+    "fw_sau": "0",
+    "service": "STATE              : 1  STOPPED",
+    "audit_sau_khi_dung": [
+      "device.uninstall",
+      "device.uninstall_failed",
+      "device.uninstall_failed"
+    ]
+  }
+}

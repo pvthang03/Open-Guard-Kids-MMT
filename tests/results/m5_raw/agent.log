@@ -1,0 +1,25 @@
+18:48:37.679 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:57690
+18:48:37.680 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 51416)]
+18:48:37.681 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: False, policy v0)
+18:48:37.861 INFO ogk.agent: Đã ghép đôi: device_id=1
+18:48:37.942 INFO ogk.agent: Áp policy v2 (trước: v0)
+18:48:42.703 INFO ogk.ws: WebSocket đã kết nối
+18:49:52.751 INFO ogk.sync: Không tới được server: HTTP 0: timed out (tiếp tục bằng policy đệm)
+18:50:07.776 INFO ogk.sync: Không tới được server: HTTP 0: timed out (tiếp tục bằng policy đệm)
+18:50:12.714 INFO ogk.ws: WS im lặng quá 90 s — nối lại
+18:50:27.785 INFO ogk.sync: Không tới được server: HTTP 0: timed out (tiếp tục bằng policy đệm)
+18:50:57.806 INFO ogk.sync: Không tới được server: HTTP 0: timed out (tiếp tục bằng policy đệm)
+18:51:37.827 INFO ogk.sync: Không tới được server: HTTP 0: timed out (tiếp tục bằng policy đệm)
+18:52:07.862 INFO ogk.agent: Lệnh #1 ADD_TIME_15M nhận qua heartbeat, trễ 112.13 s
+18:52:08.863 INFO ogk.ws: WebSocket đã kết nối
+18:54:10.967 INFO ogk.sync: Không tới được server: HTTP 0: [WinError 10054] An existing connection was forcibly closed by the remote host (tiếp tục bằng policy đệm)
+18:54:18.096 INFO ogk.sync: Không tới được server: HTTP 0: [WinError 10054] An existing connection was forcibly closed by the remote host (tiếp tục bằng policy đệm)
+18:54:30.124 INFO ogk.sync: Không tới được server: HTTP 0: [WinError 10054] An existing connection was forcibly closed by the remote host (tiếp tục bằng policy đệm)
+18:54:52.165 INFO ogk.sync: Không tới được server: HTTP 0: [WinError 10054] An existing connection was forcibly closed by the remote host (tiếp tục bằng policy đệm)
+18:55:16.177 INFO ogk.ws: WebSocket đã kết nối
+18:55:41.703 INFO ogk.ipc: IPC HTTP lắng nghe http://127.0.0.1:53021
+18:55:41.704 INFO ogk.dns: DNS proxy đang lắng nghe: [('127.0.0.1', 51416)]
+18:55:41.705 INFO ogk.agent: OGK-Agent 1.0.0 khởi động (đã ghép đôi: True, policy v2)
+18:55:41.709 INFO ogk.ws: WebSocket đã kết nối
+18:55:41.710 INFO ogk.agent: Lệnh #2 ADD_TIME_15M nhận qua ws, trễ 5.29 s
+18:55:41.945 INFO ogk.agent: Áp policy v3 (trước: v2)

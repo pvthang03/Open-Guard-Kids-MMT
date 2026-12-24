@@ -1,0 +1,58 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261122181240
+Username: <an>
+RunAs User: <an>
+Configuration Name: 
+Machine: <an>
+Host Application: <an>
+Process ID: <an>
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is <thu-muc-tam>\live\admin3.log
+== ca 21 lap lai sau ban sua (mot lan sai = mot lan dem) ==
+{"enroll": {"enrolled": true, "device_id": 4}, "sai_mat_khau": {"ok": false, "error": "wrong_password"}, "so_dong_uninst
+all_failed_sau_1_lan_sai": 1, "dung_mat_khau": {"ok": true}, "audit": ["device.uninstall", "device.uninstall_failed"]}
+== service truoc khi go dang ky ==
+
+SERVICE_NAME: OGKAgent
+        TYPE               : 10  WIN32_OWN_PROCESS
+        STATE              : 1  STOPPED
+        WIN32_EXIT_CODE    : 0  (0x0)
+        SERVICE_EXIT_CODE  : 0  (0x0)
+        CHECKPOINT         : 0x0
+        WAIT_HINT          : 0x0
+[SC] DeleteService SUCCESS
+dung 22992 "C:\Program Files\Python312\pythonw.exe" -m agent.tray
+== KIEM TRA NGUYEN TRANG ==
+service con: False
+Program Files\OpenGuardKids con: False
+ProgramData\OpenGuardKids con: False
+
+InterfaceAlias               AddressFamily ServerAddresses                                       
+--------------               ------------- ---------------                                       
+Local Area Connection* 1                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Local Area Connection* 2                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Wi-Fi                                    2 {192.168.88.1}                                        
+Bluetooth Network Connection            23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Loopback Pseudo-Interface 1             23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Luat tuong lua OGK-*: 0
+Chrome DoH policy: False
+Edge DoH policy: False
+Firefox DoH policy: False
+tai khoan ogk-be-na: False
+gio he thong: 11/22/2026 18:13:05 | w32tm: Last Successful Sync Time: unspecified
+tien trinh agent con: 0
+nslookup restricted-sim-01.example: nslookup : *** VNPT.lan can't find restricted-sim-01.example: Non-existent domain At <thu-muc-tam>\live\admin 3_cleanup.ps1:36 char:48 + ... mple: " + ((nslookup -timeout=2 restricted-sim-01.example 2>&1 | Out- ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (*** VNPT.lan ca...existent domain:String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: VNPT.lan Address: 192.168.88.1
+nslookup hcmus.edu.vn: nslookup : Non-authoritative answer: At <thu-muc-tam>\live\admin 3_cleanup.ps1:37 char:35 + ... kup hcmus.edu.vn: " + ((nslookup -timeout=2 hcmus.edu.vn 2>&1 | Out-S ... + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ + CategoryInfo : NotSpecified: (Non-authoritative answer::String) [], RemoteException + FullyQualifiedErrorId : NativeCommandError Server: VNPT.lan Address: 192.168.88.1 Name: hcmus.edu.vn Address: 123.21.32.1
+**********************
+Windows PowerShell transcript end
+End time: 20261122181306
+**********************

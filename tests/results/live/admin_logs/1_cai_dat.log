@@ -1,0 +1,210 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261122162936
+Username: <an>
+RunAs User: <an>
+Configuration Name: 
+Machine: <an>
+Host Application: <an>
+Process ID: <an>
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is <thu-muc-tam>\live\admin1.log
+== DNS truoc khi cai ==
+
+InterfaceAlias               AddressFamily ServerAddresses                                       
+--------------               ------------- ---------------                                       
+Local Area Connection* 1                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Local Area Connection* 2                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Wi-Fi                                    2 {192.168.88.1}                                        
+Bluetooth Network Connection            23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Loopback Pseudo-Interface 1             23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+
+== Cai Python 3.12 cho moi nguoi dung ==
+Found Python 3.12 [Python.Python.3.12] Version 3.12.10
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+  ██████████████████████████████  25.7 MB / 25.7 MB
+Successfully verified installer hash
+Starting package install...
+Successfully installed
+Python: True
+== Cai Wireshark (khong Npcap) ==
+Found Wireshark [WiresharkFoundation.Wireshark] Version 4.6.10
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi
+  ██████████████████████████████  76.6 MB / 76.6 MB
+Successfully verified installer hash
+Starting package install...
+Restart your PC to finish installation.
+Wireshark: True
+== Ma ghep doi moi ==
+code=WRVYS9VH
+== install.ps1 ==
+Python: C:\Program Files\Python312\python.exe
+Collecting pywin32>=306 (from -r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 3))
+  Downloading pywin32-312-cp312-cp312-win_amd64.whl.metadata (11 kB)
+Collecting psutil>=5.9 (from -r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 4))
+  Using cached psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting websocket-client>=1.7 (from -r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 5))
+  Using cached websocket_client-1.9.2-py3-none-any.whl.metadata (8.3 kB)
+Collecting pystray>=0.19.5 (from -r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 6))
+  Using cached pystray-0.19.5-py2.py3-none-any.whl.metadata (9.4 kB)
+Collecting Pillow>=10 (from -r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 7))
+  Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting six (from pystray>=0.19.5->-r C:\Program Files\OpenGuardKids\agent\requirements.txt (line 6))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading pywin32-312-cp312-cp312-win_amd64.whl (6.9 MB)
+   ---------------------------------------- 6.9/6.9 MB 30.4 MB/s eta 0:00:00
+Using cached psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Using cached websocket_client-1.9.2-py3-none-any.whl (95 kB)
+Using cached pystray-0.19.5-py2.py3-none-any.whl (49 kB)
+Downloading pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 56.1 MB/s eta 0:00:00
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: websocket-client, six, pywin32, psutil, Pillow, pystray
+  WARNING: The script wsdump.exe is installed in 'C:\Program Files\Python312\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The scripts pywin32_postinstall.exe and pywin32_testall.exe are installed in 'C:\Program Files\Python312\Scri
+pts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed Pillow-13.0.0 psutil-7.2.2 pystray-0.19.5 pywin32-312 six-1.17.0 websocket-client-1.9.2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Program Files\Python312\python.exe -m pip install --upgrade pip
+{
+  "server_url": "https://127.0.0.1:8443",
+  "server_cert_sha256": "eda45892e2c356e3c9bc538107d5270f15889b543786b9645eafdf35ec1f3dff",
+  "ca_file": null,
+  "allow_insecure_http": false,
+  "request_timeout_sec": 10.0,
+  "heartbeat_sec": 60,
+  "dns_enabled": true,
+  "dns_listen": [
+    "127.0.0.1",
+    "::1"
+  ],
+  "dns_port": 53,
+  "upstream_dns": [],
+  "fallback_upstream_dns": [],
+  "manage_network": true,
+  "tz_offset_minutes": 420,
+  "clock_jump_threshold_sec": 60,
+  "server_skew_warn_sec": 120,
+  "ipc_host": "127.0.0.1",
+  "ipc_port": 47653,
+  "require_tray": true,
+  "tray_command": null,
+  "probe_enabled": true,
+  "log_level": "INFO"
+}
+moving host exe 'C:\Program Files\Python312\Lib\site-packages\win32\pythonservice.exe' -> 'C:\Program Files\Python312\py
+thonservice.exe'
+copying helper dll 'C:\Program Files\Python312\Lib\site-packages\pywin32_system32\pywintypes312.dll' -> 'C:\Program File
+s\Python312\pywintypes312.dll'
+Đã cài service OGKAgent (LocalSystem, tự khởi động cùng Windows).
+[SC] ChangeServiceConfig2 SUCCESS
+[SC] ChangeServiceConfig2 SUCCESS
+Đã đặt Recovery Options: restart/5s, restart/5s, restart/30s.
+start: OK
+Ghép đôi thành công: device_id = 2. Từ giờ biểu tượng OpenGuard Kids sẽ luôn hiển thị.
+{
+  "enrolled": true,
+  "device_id": 2,
+  "state": "ok",
+  "lock_reason": null,
+  "paused_until": null,
+  "used_sec": 1,
+  "quota_sec": 7200,
+  "remaining_sec": 7199,
+  "grace_left_sec": 0,
+  "schedule_allowed_now": true,
+  "categories": {},
+  "policy_version": 0,
+  "server_online": true,
+  "ws_connected": false,
+  "last_sync": "2026-11-22T09:31:46Z",
+  "offline_mode": null,
+  "queued_events": 0,
+  "trusted_time": "2026-11-22T09:31:46Z",
+  "child_account_is_admin": true
+}
+
+CẢNH BÁO: tài khoản đang dùng máy thuộc nhóm Administrators. Đề bài (F5) yêu cầu tài khoản của trẻ là tài khoản THƯỜNG —
+ hãy đổi trong Settings > Accounts > Family & other users.
+
+Xong. Kiểm tra: Get-Service OGKAgent ; sc.exe qfailure OGKAgent ; nslookup restricted-sim-01.example
+Gỡ cài đặt hợp pháp: cd 'C:\Program Files\OpenGuardKids'; python -m agent.service uninstall  (cần mật khẩu phụ huynh)
+install.ps1 mat 17.6386081 s
+== Kiem tra ==
+
+
+Name      : OGKAgent
+Status    : Running
+StartType : Automatic
+[SC] QueryServiceConfig SUCCESS
+
+SERVICE_NAME: OGKAgent
+        TYPE               : 10  WIN32_OWN_PROCESS
+        START_TYPE         : 2   AUTO_START
+        ERROR_CONTROL      : 1   NORMAL
+        BINARY_PATH_NAME   : "C:\Program Files\Python312\pythonservice.exe"
+        LOAD_ORDER_GROUP   :
+        TAG                : 0
+        DISPLAY_NAME       : OpenGuard Kids Agent
+        DEPENDENCIES       :
+        SERVICE_START_NAME : LocalSystem
+[SC] QueryServiceConfig2 SUCCESS
+
+SERVICE_NAME: OGKAgent
+        RESET_PERIOD (in seconds)    : 86400
+        REBOOT_MESSAGE               :
+        COMMAND_LINE                 :
+        FAILURE_ACTIONS              : RESTART -- Delay = 5000 milliseconds.
+                                       RESTART -- Delay = 5000 milliseconds.
+                                       RESTART -- Delay = 30000 milliseconds.
+C:\Program Files\OpenGuardKids BUILTIN\Users:(OI)(CI)(RX)
+                               BUILTIN\Administrators:(OI)(CI)(F)
+                               NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+C:\ProgramData\OpenGuardKids NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                             BUILTIN\Administrators:(OI)(CI)(F)
+
+Successfully processed 1 files; Failed processing 0 files
+
+InterfaceAlias               AddressFamily ServerAddresses                                       
+--------------               ------------- ---------------                                       
+Local Area Connection* 1                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Local Area Connection* 2                23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Wi-Fi                                    2 {127.0.0.1}                                           
+Wi-Fi                                   23 {::1}                                                 
+Bluetooth Network Connection            23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+Loopback Pseudo-Interface 1             23 {fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
+
+DisplayName       Direction Action Enabled
+-----------       --------- ------ -------
+OGK-Block-DNS-Out  Outbound  Block    True
+OGK-Block-DoH-IP   Outbound  Block    True
+OGK-Block-DNS-Out  Outbound  Block    True
+OGK-Block-DoH-IP   Outbound  Block    True
+OGK-Block-DoT      Outbound  Block    True
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome
+    DnsOverHttpsMode    REG_SZ    off
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge
+    DnsOverHttpsMode    REG_SZ    off
+**********************
+Windows PowerShell transcript end
+End time: 20261122163208
+**********************
